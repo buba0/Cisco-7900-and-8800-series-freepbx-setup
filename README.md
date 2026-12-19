@@ -259,7 +259,7 @@ Setup is mostly the same as the 7900 series, with one extra step. Put these two 
 - [ITLFile.tlv](files/ITLFile.tlv) — courtesy of [Ryan Kim](https://github.com/csptechnologies)
 - [softkeys.xml](files/softkeys.xml)
 
-Having trouble with an 8800? Open a [GitHub issue](https://github.com/buba0/cisco-7900-series-freepbx-setup/issues).
+Having trouble with an 8800? Open a [GitHub issue](https://github.com/buba0/Cisco-7900-and-8800-series-freepbx-setup/issues).
 
 ---
 
@@ -345,7 +345,7 @@ The only real difference is a ringtone section inside `<vendorConfig>`, which se
 
 ## Contact
 
-Questions? Email [jakub.bednarczyk@mail.buba.net.pl](mailto:jakub.bednarczyk@mail.buba.net.pl) or open a [GitHub issue](https://github.com/buba0/cisco-7900-series-freepbx-setup/issues).
+Questions? Email [jakub.bednarczyk@mail.buba.net.pl](mailto:jakub.bednarczyk@mail.buba.net.pl) or open a [GitHub issue](https://github.com/buba0/Cisco-7900-and-8800-series-freepbx-setup/issues).
 
 &copy; 2025 [buba.net.pl](https://buba.net.pl)
 
